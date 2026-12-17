@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KRYVORA | The Art of Identity</title>
+<meta name="description" content="KRYVORA Mobile Tattoo Service. Not Just Ink. It's Your Identity. Based in Makati City, Philippines.">
+<meta name="theme-color" content="#090909">
+
+<style>
+:root {
+  --black:#090909;
+  --dark:#151515;
+  --red:#b71932;
+  --white:#f7f5f3;
+  --gray:#aaa;
+}
+* {box-sizing:border-box;scroll-behavior:smooth}
+body {
+  margin:0;background:var(--black);color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.6
+}
+header {
+  position:sticky;top:0;z-index:10;
+  background:rgba(9,9,9,.96);
+  border-bottom:1px solid #292929;
+  padding:15px 7%;
+  display:flex;justify-content:space-between;align-items:center
+}
+.logo {font-size:24px;font-weight:900;letter-spacing:5px;color:white}
+.logo span {color:var(--red)}
+nav {display:flex;gap:20px;flex-wrap:wrap}
+nav a {color:#ddd;text-decoration:none;font-size:12px;letter-spacing:1px}
+nav a:hover {color:#e33b51}
+.hero {
+  min-height:590px;padding:110px 8%;
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,#090909 10%,rgba(9,9,9,.86) 55%,rgba(9,9,9,.4)),
+  radial-gradient(ellipse at 80% 40%,#52101d,#090909 65%);
+}
+.hero-content {max-width:700px}
+.eyebrow {color:#e33b51;letter-spacing:5px;font-size:12px}
+h1 {font-size:clamp(45px,8vw,88px);line-height:1.03;margin:20px 0}
+h1 span {color:var(--red)}
+.hero p {color:#ccc;max-width:550px;font-size:17px}
+.btn {
+  display:inline-block;background:var(--red);color:white;
+  border:1px solid var(--red);padding:14px 25px;
+  text-decoration:none;font-weight:bold;letter-spacing:1px;
+  cursor:pointer
+}
+.btn:hover {background:#8d1026}
+section {padding:85px 8%}
+.section-label {color:#e33b51;letter-spacing:4px;font-size:11px}
+h2 {font-size:35px;line-height:1.2;margin:12px 0 25px}
+.muted {color:#aaa}
+.about {background:#111}
+.about-text {max-width:800px;color:#ccc;font-size:16px}
+.about-text p {margin-bottom:20px}
+.grid {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:15px
+}
+.style-card {
+  background:linear-gradient(145deg,#202020,#101010);
+  border:1px solid #333;padding:28px 20px;min-height:145px
+}
+.style-card h3 {margin:0 0 8px;color:white}
+.style-card p {font-size:13px;color:#aaa;margin:0}
+.price-note {
+  background:#171717;border-left:3px solid var(--red);
+  padding:25px;color:#ccc;max-width:750px
+}
+.booking {background:#111}
+.booking-wrap {
+  max-width:850px;background:#181818;
+  border:1px solid #333;padding:30px
+}
+.form-grid {
+  display:grid;grid-template-columns:1fr 1fr;gap:17px
+}
+.field {display:flex;flex-direction:column;gap:7px}
+.field.full {grid-column:1/-1}
+label {font-size:12px;color:#ddd;letter-spacing:1px}
+input,select,textarea {
+  width:100%;padding:13px;background:#0d0d0d;
+  border:1px solid #444;color:white;font:inherit;
+  border-radius:0
+}
+textarea {min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus {
+  outline:1px solid var(--red);border-color:var(--red)
+}
+button:disabled {opacity:.5;cursor:not-allowed}
+#message {margin-top:18px;font-weight:bold}
+.contact {background:#090909}
+footer {
+  padding:30px 8%;border-top:1px solid #292929;
+  color:#888;font-size:12px;text-align:center
+}
+@media(max-width:650px) {
+  header {align-items:flex-start;gap:12px;flex-direction:column}
+  nav {gap:12px}
+  .hero {min-height:500px;padding:80px 7%}
+  section {padding:65px 7%}
+  .form-grid {grid-template-columns:1fr}
+  .field.full {grid-column:auto}
+  .booking-wrap {padding:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KRYVORA<span>.</span></div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#gallery">STYLES</a>
+    <a href="#prices">PRICES</a>
+    <a href="#booking">APPOINTMENT</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">THE ART OF IDENTITY</div>
+    <h1>NOT JUST INK.<br>IT'S YOUR <span>IDENTITY.</span></h1>
+    <p>
+      Some stories are not told. They are carried.
+      Every mark has a meaning. Let your story become art.
+    </p>
+    <a class="btn" href="#booking">REQUEST AN APPOINTMENT</a>
+    <p style="font-size:12px;letter-spacing:2px;margin-top:25px">
+      MOBILE TATTOO SERVICE · MAKATI CITY, PHILIPPINES
+    </p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-label">OUR PHILOSOPHY</div>
+  <h2>Beyond What Words Can Hold.</h2>
+  <div class="about-text">
+    <p>Some things are too deep to be spoken, too personal to be explained, and too important to be forgotten.</p>
+    <p>May mga kuwentong hindi kayang sabihin ng bibig. May mga sugat na hindi nakikita ng mata. May mga alaala at paniniwalang tahimik na bumubuo sa pagkatao ng isang tao.</p>
+    <p>Sa KRYVORA, ang tattoo ay hindi lamang tinta sa balat.</p>
+    <p>Ito ay isang tahimik na patotoo ng mga bagay na humubog sa atin—mga laban na nalampasan, mga taong hindi malilimutan, mga pangarap na ipinaglaban, at mga bahagi ng sarili na pinili nating panatilihin.</p>
+    <p>Hindi lahat ng marka ay ginawa upang makita ng iba. May mga markang ginawa upang maalala natin kung sino tayo.</p>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-label">EXPLORE YOUR STYLE</div>
+  <h2>Tattoo Styles</h2>
+  <p class="muted">Discover a style that represents your story.</p>
+  <div class="grid">
+    <div class="style-card"><h3>Realism</h3><p>Detailed artwork inspired by real life.</p></div>
+    <div class="style-card"><h3>Japanese</h3><p>Traditional-inspired bold designs.</p></div>
+    <div class="style-card"><h3>Tribal</h3><p>Powerful patterns and symbolic forms.</p></div>
+    <div class="style-card"><h3>Minimalist</h3><p>Clean, subtle and meaningful tattoos.</p></div>
+    <div class="style-card"><h3>Lettering</h3><p>Words, names, dates and personal messages.</p></div>
+    <div class="style-card"><h3>Custom Design</h3><p>An original concept created around your story.</p></div>
+  </div>
+</section>
+
+<section id="prices" class="about">
+  <div class="section-label">PRICE GUIDE</div>
+  <h2>Every Design Is Different.</h2>
+  <div class="price-note">
+    Tattoo quotations depend on design complexity, size, placement,
+    and estimated working time.
+    <br><br>
+    Send us your idea and reference details for an individual quotation.
+    No final price is confirmed until reviewed by KRYVORA.
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="section-label">LET'S CREATE YOUR STORY</div>
+  <h2>Request an Appointment</h2>
+  <p class="muted">Complete the form below. Your appointment is a request and is not confirmed until reviewed by our team.</p>
+
+  <div class="booking-wrap">
+    <form id="bookingForm">
+      <div class="form-grid">
+
+        <div class="field">
+          <label>FULL NAME *</label>
+          <input name="name" required maxlength="100" placeholder="Your complete name">
+        </div>
+
+        <div class="field">
+          <label>CONTACT NUMBER *</label>
+          <input name="phone" required maxlength="30" placeholder="09XXXXXXXXX">
+        </div>
+
+        <div class="field full">
+          <label>EMAIL ADDRESS</label>
+          <input name="email" type="email" maxlength="120" placeholder="your@email.com">
+        </div>
+
+        <div class="field">
+          <label>TATTOO STYLE *</label>
+          <select name="style" required>
+            <option value="">Select style</option>
+            <option>Realism</option>
+            <option>Japanese</option>
+            <option>Tribal</option>
+            <option>Minimalist</option>
+            <option>Lettering</option>
+            <option>Custom Design</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>TATTOO SIZE *</label>
+          <select name="size" required>
+            <option value="">Select size</option>
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+            <option>Full Sleeve</option>
+            <option>Custom Size</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>BODY PLACEMENT *</label>
+          <input name="placement" required maxlength="100" placeholder="Example: Forearm">
+        </div>
+
+        <div class="field">
+          <label>PREFERRED DATE *</label>
+          <input name="preferredDate" type="date" required>
+        </div>
+
+        <div class="field full">
+          <label>HOME SERVICE AREA / CITY *</label>
+          <input name="serviceArea" required maxlength="150" placeholder="City or area only">
+        </div>
+
+        <div class="field full">
+          <label>DESCRIBE YOUR TATTOO IDEA</label>
+          <textarea name="idea" maxlength="1500" placeholder="Tell us about your design, meaning, or inspiration..."></textarea>
+        </div>
+
+        <div class="field full">
+          <button class="btn" id="submitBtn" type="submit">SUBMIT APPOINTMENT REQUEST</button>
+        </div>
+      </div>
+      <div id="message" role="status"></div>
+      <p class="muted" style="font-size:11px">
+        By submitting, you agree that KRYVORA may contact you about your appointment request.
+        Submission does not guarantee a confirmed booking.
+      </p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">GET IN TOUCH</div>
+  <h2>Your Story. Your Identity.</h2>
+  <p class="muted">KRYVORA Tattoo Studio</p>
+  <p class="muted">Mobile Tattoo Service</p>
+  <p class="muted">Based in Makati City, Philippines</p>
+  <p class="muted">Appointments by request and subject to confirmation.</p>
+  <a class="btn" href="#booking">BOOK A CONSULTATION</a>
+</section>
+</main>
+
+<footer>
+  <div class="logo">KRYVORA<span>.</span></div>
+  <p>NOT JUST INK. IT'S YOUR IDENTITY.</p>
+  <p>© 2026 KRYVORA TATTOO STUDIO. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {
+  getFirestore,
+  collection,
+  addDoc,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAwqljXHcczO7MNoTEBALOMUJbXtcWZhg8",
+  authDomain: "kryvora-bdf56.firebaseapp.com",
+  projectId: "kryvora-bdf56",
+  storageBucket: "kryvora-bdf56.firebasestorage.app",
+  messagingSenderId: "747516081612",
+  appId: "1:747516081612:web:0fc319a4d22ded48ab1969"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const form = document.getElementById("bookingForm");
+const button = document.getElementById("submitBtn");
+const message = document.getElementById("message");
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  button.disabled = true;
+  button.textContent = "SUBMITTING...";
+  message.textContent = "";
+
+  const data = new FormData(form);
+
+  const appointment = {
+    name: String(data.get("name") || "").trim(),
+    phone: String(data.get("phone") || "").trim(),
+    email: String(data.get("email") || "").trim(),
+    style: String(data.get("style") || ""),
+    size: String(data.get("size") || ""),
+    placement: String(data.get("placement") || "").trim(),
+    preferredDate: String(data.get("preferredDate") || ""),
+    serviceArea: String(data.get("serviceArea") || "").trim(),
+    idea: String(data.get("idea") || "").trim(),
+    status: "pending",
+    createdAt: serverTimestamp()
+  };
+
+  try {
+    await addDoc(collection(db, "appointments"), appointment);
+
+    message.style.color = "#62d995";
+    message.textContent =
+      "Your appointment request has been submitted! Our team will contact you for confirmation.";
+
+    form.reset();
+
+  } catch (error) {
+    console.error("Appointment submission error:", error);
+    message.style.color = "#ff6578";
+    message.textContent =
+      "Unable to submit your request right now. Please try again later.";
+  }
+
+  button.disabled = false;
+  button.textContent = "SUBMIT APPOINTMENT REQUEST";
+});
+</script>
+
+</body>
+</html>
